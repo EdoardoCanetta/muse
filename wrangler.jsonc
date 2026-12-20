@@ -13,5 +13,5 @@
   "secrets": {
     "required": ["ICLOUD_USERNAME", "ICLOUD_APP_PASSWORD", "APPROVAL_PASSWORD"]
   },
-  "kv_namespaces": [{ "binding": "OAUTH_KV" }]
+  "kv_namespaces": [{ "binding": "OAUTH_KV", "id': '99eb68fbf0a94017b705a72b82570f30" }]
 }
